@@ -6,13 +6,14 @@
 DB.update( index, data[, eraseEmpty, callback] );
 ```
 
-### `index`
+## Arguments
+#### `index`
 Which record to update. If DB.records[index] does not exist, the function will return an error.
 
-### `data`
+#### `data`
 The data to write to the database. See `overwrite` for more writing behavior.
 
-### `eraseEmpty`
+#### `eraseEmpty`
 Whether the data will overwrite existing data. Equal to `false` by default. The following table explains the writing behavior best:
 
 | `data`   | `record` | `eraseEmpty` | Result |
